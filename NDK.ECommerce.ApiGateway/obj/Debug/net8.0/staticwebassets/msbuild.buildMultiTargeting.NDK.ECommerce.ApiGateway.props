@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\NDK.ECommerce.ApiGateway.props" />
+</Project>

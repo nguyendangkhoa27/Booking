@@ -1,0 +1,6 @@
+@NDK.ECommerce.User_HostAddress = http://localhost:5088
+
+GET {{NDK.ECommerce.User_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,24 @@
+{
+  "Version": 1,
+  "Hash": "+cr1Flcs0rC4VIJsaev6SZRCvlS4fc/1IWK7L9yBuKI=",
+  "Source": "NDK.ECommerce.Users",
+  "BasePath": "_content/NDK.ECommerce.Users",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [
+    {
+      "Identity": "D:\\Workspace\\NDK.ECommerce\\NDK.ECommerce.Infrastructure\\NDK.ECommerce.Infrastructure.csproj",
+      "Version": 2,
+      "Source": "NDK.ECommerce.Infrastructure",
+      "GetPublishAssetsTargets": "ComputeReferencedStaticWebAssetsPublishManifest;GetCurrentProjectPublishStaticWebAssetItems",
+      "AdditionalPublishProperties": "Configuration=Debug;Platform=AnyCPU",
+      "AdditionalPublishPropertiesToRemove": "WebPublishProfileFile;TargetFramework",
+      "GetBuildAssetsTargets": "GetCurrentProjectBuildStaticWebAssetItems",
+      "AdditionalBuildProperties": "Configuration=Debug;Platform=AnyCPU",
+      "AdditionalBuildPropertiesToRemove": "WebPublishProfileFile;TargetFramework"
+    }
+  ],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "liV3Y7QwstdsYukgw4K0zx9XNFvsrP4rHWWol6swfso=",
+  "Source": "NDK.ECommerce.ApiGateway",
+  "BasePath": "_content/NDK.ECommerce.ApiGateway",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

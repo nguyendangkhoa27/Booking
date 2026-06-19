@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\buildMultiTargeting\NDK.ECommerce.Infrastructure.props" />
+</Project>
